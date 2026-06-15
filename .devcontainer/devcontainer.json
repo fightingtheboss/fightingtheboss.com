@@ -12,7 +12,7 @@
   "features": {
     "ghcr.io/devcontainers/features/git:1": {},
     "ghcr.io/devcontainers/features/github-cli:1": {},
-    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/devcontainers/features/node:2": {},
     "ghcr.io/devcontainers-contrib/features/prettier:1": {},
     "ghcr.io/devcontainers-contrib/features/typescript:2": {},
     "ghcr.io/dhoeric/features/flyctl:1": {
